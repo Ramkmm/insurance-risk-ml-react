@@ -1,77 +1,41 @@
-# 🏠 House Insurance Risk Prediction System
+🏠 Open-Access, Explainable Property & Climate Risk Scoring Engine
 
-AI-powered property risk assessment application built with React, FastAPI, XGBoost, MongoDB and JWT authentication.
+Real-time property risk assessment and dynamic underwriting API powered by XGBoost, SHAP feature explainability, FastAPI, and React.
 
-## 🚀 Live Demo
+🚀 Live Links & Interactive API
 
-**Primary demo:** https://houseinsurancerisk.site
+• Primary Live Web App: https://houseinsurancerisk.site
+• Vercel Mirror: vercel.app
+• Backend API (Render): onrender.com
+• Interactive Swagger API Docs: onrender.com
+Reviewer Quick-Test Note: (Optional: Add a pre-created test login here, e.g., Email: demo@test.com / Password: Demo@1234, so reviewers can test /predict in 10 seconds without signing up).
 
-**Vercel deployment:** https://insurance-risk-ml-react.vercel.app
+🎯 Why This Project Matters
 
-**Backend API:** https://insurance-risk-ml.onrender.com
+Legacy actuarial software (e.g., Verisk/ISO) relies on slow batch rules and opaque "black-box" pricing, while enterprise aerial-imagery platforms (e.g., Cape Analytics) are priced exclusively for Tier-1 US carriers.
+Mid-market insurers, lenders, and emerging markets—especially across India and South Asia—lack fast, affordable, and regulator-compliant pre-policy risk infrastructure. This engine solves that gap by delivering:
+• Sub-second risk scoring via a lightweight REST API (POST /predict).
+• Per-property SHAP feature explainability, showing exact risk drivers behind every score and premium rate to satisfy underwriting transparency standards.
+• End-to-end full-stack architecture ready for MGA, broker, or embedded-insurance integration.
 
-**Swagger API docs:** https://insurance-risk-ml.onrender.com/docs
+🧠 Technical Stack & Architecture
 
-**GitHub:** https://github.com/Ramkmm/insurance-risk-ml-react
+• ML & Explainability: Python, XGBoost, SHAP (feature importance & local attribution), Scikit-Learn
+• Backend API: FastAPI, Uvicorn, JWT Authentication, MongoDB
+• Frontend: React, Vite
+• Deployment & Infra: Docker, Render (API), Vercel (Frontend), GitHub Actions CI/CD
+Show Code
+Download diagram SVG
 
-## ✨ What it does
+🧪 Demo Flow
 
-The application accepts property information and returns:
+1. Open the live web app at houseinsurancerisk.site.
+2. Sign in (or register a quick demo account).
+3. Enter property attributes (valuation, construction, location/hazard inputs) and click Calculate Risk.
+4. Inspect the real-time Risk Score, Risk Tier (Low / Medium / High), Illustrative Annual Premium, and Per-Property Feature Importance.
 
-- AI-generated property risk score
-- Low / Medium / High risk category
-- Illustrative annual premium
-- Premium rate
-- Property value summary
-- Feature importance for model explainability
+🗺️ 12-Month R&D Roadmap
 
-## 🧠 ML & Engineering
-
-- **Model:** XGBoost risk prediction
-- **API:** FastAPI + Uvicorn
-- **Frontend:** React + Vite
-- **Database:** MongoDB
-- **Authentication:** JWT-protected API endpoints
-- **Deployment:** Vercel + Render
-- **API documentation:** FastAPI Swagger UI
-- **Containerization:** Docker
-
-## 🏗️ Architecture
-
-```text
-Browser
-  │
-  ▼
-React + Vite
-  │ HTTPS + JWT
-  ▼
-FastAPI on Render
-  ├── /auth/register
-  ├── /auth/login
-  ├── /auth/me
-  └── /predict
-       │
-       ├── XGBoost model
-       ├── Feature importance
-       └── Premium calculation
-              │
-              ▼
-           MongoDB
-```
-
-## 🔐 Demo flow
-
-1. Open the live demo.
-2. Register a demo account.
-3. Sign in.
-4. Enter property details.
-5. Click **Calculate risk**.
-6. Review risk score, category, premium estimate and feature importance.
-
-## ⚠️ Demo disclaimer
-
-This project is a machine-learning demonstration. Premium values are illustrative estimates and are **not actuarial insurance quotes**.
-
-## 🎯 Portfolio value
-
-This project demonstrates an end-to-end ML application covering model inference, REST API development, authentication, database integration, explainability, React UI development, cloud deployment and production-style API integration.
+• Granular Emerging-Market Geospatial Layers: Integrate open flood, heat-stress, and regional building-code datasets tailored for Indian urban and semi-urban districts.
+• Batch Portfolio Scoring & Webhooks: Add asynchronous bulk underwriting endpoints for regional insurers and micro-finance lenders.
+• Open Actuarial Benchmark: Publish anonymized validation benchmarks comparing lightweight gradient-boosted models against traditional static tariff tables.
