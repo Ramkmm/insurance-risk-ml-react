@@ -37,6 +37,6 @@ Download diagram SVG
 
 🗺️ 12-Month R&D Roadmap
 
-• RAG & Multi-Agent Underwriting (LangGraph): Add Retrieval-Augmented Generation for policy and property inspection documents orchestrated via LangGraph (1:27).
+• RAG & Multi-Agent Underwriting (LangGraph): Add Retrieval-Augmented Generation for policy and property inspection documents orchestrated via LangGraph.
 • Granular Emerging-Market Geospatial Layers: Integrate open flood, heat-stress, and regional building-code datasets tailored for Indian urban and semi-urban districts.
 • Open Actuarial Benchmark: Publish anonymized validation benchmarks comparing lightweight gradient-boosted models against traditional static tariff tables.
